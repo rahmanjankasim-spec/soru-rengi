@@ -1,0 +1,5 @@
+{
+  "name": "soru-rengi",
+  "owner": { "name": "Alparslanuyghur" },
+  "plugins": [{ "name": "soru-rengi", "source": "./" }]
+}
