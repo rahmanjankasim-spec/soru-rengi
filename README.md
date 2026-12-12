@@ -7,7 +7,7 @@ A Claude Code mod that draws your own prompts in yellow with a `❯` marker, so 
 At the prompt of a terminal session:
 
 ```
-/plugin install soru-rengi --marketplace Alparslanuyghur/soru-rengi
+/plugin install soru-rengi --marketplace rahmanjankasim-spec/soru-rengi
 ```
 
 Answer `y` to add the marketplace, then press Enter to choose the user scope.
@@ -15,7 +15,7 @@ Answer `y` to add the marketplace, then press Enter to choose the user scope.
 From a shell:
 
 ```
-claude plugin install soru-rengi --marketplace Alparslanuyghur/soru-rengi
+claude plugin install soru-rengi --marketplace rahmanjankasim-spec/soru-rengi
 ```
 
-In the desktop app, where `/plugin` does not run: click + next to the prompt box, then Plugins, Add marketplace with `Alparslanuyghur/soru-rengi`, then Add plugin.
+In the desktop app, where `/plugin` does not run: click + next to the prompt box, then Plugins, Add marketplace with `rahmanjankasim-spec/soru-rengi`, then Add plugin.
